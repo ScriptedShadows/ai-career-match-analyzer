@@ -6,6 +6,8 @@ Upload a resume PDF, paste a job description, and get an honest read in about 30
 
 The scoring is deliberately opinionated: Technical Skills (35%), Experience (30%), Soft Skills (20%), Education (15%), each scored against an explicit rubric rather than vibes. If the resume is a weak match, it says so.
 
+<img src="docs/results.png" alt="CareerMatch results — 92/100 strong match with score breakdown, strengths, and gap analysis" width="900">
+
 ## How it works
 
 ```
